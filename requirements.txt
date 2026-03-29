@@ -1,0 +1,8 @@
+pytelegrambotapi
+requests
+rich
+bs4
+pytz
+dateparser
+python-dotenv
+sqlalchemy

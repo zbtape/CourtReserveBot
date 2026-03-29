@@ -1,0 +1,11 @@
+{
+  "player1": {
+    "email": "user@example.com",
+    "password": "your-password",
+    "member_id": "123456",
+    "org_member_id": "654321",
+    "first_name": "First",
+    "last_name": "Last",
+    "membership_number": "1000"
+  }
+}
